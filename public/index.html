@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leren Ballen Met Oranje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="vlag">
+        <img id="logo" src="images/koningshuis.jfif">
+    </header>
+
+    <main id="heel">
+        <img class="koeman" src="images/koeman.png">
+        <img class="vvd" src="images/vvd.png">
+
+        <div id="tekstje">
+            <h1>Welkom bij Leren Ballen Met Oranje!</h1>
+            <p>Stel je voetbalvragen aan Koeman en Virgil van Dijk, of test je kennis met de quiz. Klik op "Start quiz" of typ je vraag hieronder.</p>
+        </div>
+
+        <div id="chatDiv">
+            <div id="chat"></div>
+
+            <form id="inputBalk">
+                <button type="button" id="quizKnop">Start quiz</button>
+                <input type="text" id="prompt" name="prompt" placeholder="Stel je voetbalvraag...">
+                <button type="submit" id="sturen">Stuur</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.0/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
